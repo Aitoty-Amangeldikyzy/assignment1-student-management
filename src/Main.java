@@ -1,6 +1,6 @@
 public class Main {
 
-
+    /** Returns the student with the highest GPA  */
     static Student getTopStudent(Student[] arr) {
         Student top = null;
         for (Student s : arr) {
@@ -11,7 +11,7 @@ public class Main {
         return top;
     }
 
-
+    /** Sums credits of all students. */
     static int countHonors(Student[] arr) {
         int count = 0;
         for (Student s : arr) {
@@ -43,7 +43,7 @@ public class Main {
                 new Student("Ali Kassym", 1005, "IT Management")
         };
 
-
+// Modify GPAs and credits
         students[0].updateGPA(3.8);
         students[0].addCredits(60);
         students[1].updateGPA(3.2);
@@ -60,7 +60,7 @@ public class Main {
             System.out.println(s);
         }
 
-
+// Course with composition
         Course course = new Course("Object-Oriented Programming", "N. Amilbek", 5);
         for (int i = 0; i < students.length; i++) {
             course.addStudent(students[i], i);
@@ -71,7 +71,7 @@ public class Main {
         System.out.println("Highest credit student: " + course.highestCreditStudent());
         System.out.printf("Average GPA: %.2f%n", course.courseAverageGPA());
 
-
+// Error handling demo
         System.out.println("\n=== Error handling ===");
         course.addStudent(students[0], 10);
         try {
