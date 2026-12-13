@@ -1,7 +1,9 @@
 # Assignment 1: Object-Oriented Student Management System
 
 **Course:** Object-Oriented Programming (Java), Astana IT University
+
 **Author:** Aitoty Amangeldikyzy
+
 **Group:** BDA - 2606
 
 ## A. Project Overview
